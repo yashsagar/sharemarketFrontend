@@ -1,0 +1,19 @@
+/* nav a {
+  color: black;
+}
+
+nav a.active-link {
+  color: blue;
+} */
+
+.active-link .MuiListItemButton-root {
+  background-color: rgb(135, 186, 237);
+}
+
+.active-link .MuiListItemText-root {
+  color: black;
+}
+
+.active-link .MuiListItemButton-root:hover {
+  background-color: rgb(135, 186, 237);
+}
