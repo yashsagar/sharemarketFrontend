@@ -1,0 +1,50 @@
+.border1 {
+  border: 1px solid #e0e0e0;
+}
+th {
+  width: 0% !important;
+}
+
+.downloadButton {
+  width: 110px !important;
+}
+
+.MuiInputLabel-animated {
+  font-size: 12px !important;
+}
+
+.font12 {
+  font-size: 12px !important;
+}
+
+.headerBtns {
+  display: flex;
+  justify-content: start;
+  flex: 1;
+  margin: "0px 0px 10px 0px";
+}
+
+.tableContainer {
+  padding: 15px 0px 0px 0px !important;
+}
+
+.tableColBtn span {
+  cursor: pointer;
+  z-index: 15;
+  width: min-content;
+  height: min-content;
+  background-color: #457ab1 !important;
+  border-radius: 0px 5px 5px 0px;
+  color: white;
+  padding: 4px 0px;
+  display: table-cell;
+  vertical-align: middle;
+  writing-mode: vertical-lr;
+}
+.tableColBtn span:hover {
+  background-color: #00456f !important;
+}
+
+.addBtn {
+  margin: 0px 10px 0px 0px !important;
+}

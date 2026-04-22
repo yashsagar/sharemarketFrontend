@@ -1,4 +1,4 @@
-import CustomBreadcrumbs from "../components/breadCrumbs/BreadCrumb";
+import CustomBreadcrumbs from "../../components/breadCrumbs/BreadCrumb";
 
 const DayToDayUpdate = () => {
   return (

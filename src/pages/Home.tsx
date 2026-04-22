@@ -2,8 +2,10 @@ import { useNavigate } from "react-router-dom";
 import { dashBoardList } from "../const/dashBoardList";
 import { routes } from "../const/routes";
 import { toast } from "react-toastify";
+import { FC } from "react";
+import _ from "lodash";
 
-const Home = () => {
+const Home: FC = () => {
   const cardList = Object.entries(dashBoardList);
 
   const navigate = useNavigate();
@@ -14,7 +16,15 @@ const Home = () => {
       toast.error("Card name not found");
       return;
     }
-    navigate(`/${routes[cardName as keyof typeof routes]}`);
+
+    const pathValue = _.get(routes, cardName);
+
+    if (!pathValue) {
+      toast.error("Invalid path name");
+      return;
+    }
+
+    navigate(`/${pathValue}`);
   };
 
   return (

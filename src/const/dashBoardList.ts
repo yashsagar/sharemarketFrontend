@@ -1,6 +1,6 @@
 export const dashBoardList = {
-  oneTimeSeeding: "One Time Seeding",
-  manualUpdate: "Manual Update",
-  dayToDayUpdate: "Day To Day Update",
-  charts: "Charts",
+  "oneTimeSeeding.oneTimeSeeding": "One Time Seeding",
+  "manualUpdate.manualUpdate": "Manual Update",
+  "dayToDayUpdate.dayToDayUpdate": "Day To Day Update",
+  "charts.charts": "Charts",
 } as const;

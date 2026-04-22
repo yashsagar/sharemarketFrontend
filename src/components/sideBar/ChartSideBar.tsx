@@ -47,19 +47,19 @@ const ChartSideBar: React.FC = () => {
     return [
       // default block
       {
-        to: routes.vixs,
+        to: routes.charts.vixs,
         label: "Vixs",
         block: "default",
         subBlock: null,
       },
       {
-        to: routes.vixs1,
+        to: routes.charts.vixs1,
         label: "Vixs1",
         block: "default",
         subBlock: null,
       },
       {
-        to: routes.vixs2,
+        to: routes.charts.vixs2,
         label: "Vixs2",
         block: "default",
         subBlock: null,
@@ -125,7 +125,7 @@ const ChartSideBar: React.FC = () => {
     Record<string, (BlockName | subBlockName)[]>
   >(() => {
     return {
-      [routes.dayToDayUpdate]: ["default"],
+      [routes.dayToDayUpdate.dayToDayUpdate]: ["default"],
 
       // Add other mappings here as needed
     };
@@ -158,8 +158,7 @@ const ChartSideBar: React.FC = () => {
       }));
     } else {
       const savedOpenStates = JSON.parse(
-        localStorage.getItem("administrationOpenStates") ||
-          JSON.stringify(initialOpenStates),
+        localStorage.getItem("charts") || JSON.stringify(initialOpenStates),
       );
       setOpenStates(savedOpenStates);
     }
@@ -175,10 +174,7 @@ const ChartSideBar: React.FC = () => {
         ...prev,
         [key]: !prev[key],
       };
-      localStorage.setItem(
-        "administrationOpenStates",
-        JSON.stringify(newState),
-      );
+      localStorage.setItem("charts", JSON.stringify(newState));
       return newState;
     });
   };
@@ -342,7 +338,7 @@ const ChartSideBar: React.FC = () => {
           aria-labelledby="nested-list-subheader"
           subheader={
             <ListSubheader component="div" id="nested-list-subheader">
-              {"Administration"}
+              {"Charts"}
             </ListSubheader>
           }
         >

@@ -15,6 +15,7 @@ const SideBarTemplate: FC<Props> = ({ SideBar }) => {
   useEffect(() => {
     setIsDesktopNavOpen(isDesktopScreen);
   }, [isDesktopScreen]);
+
   return (
     <div style={{ height: "100%", display: "flex" }}>
       <button
@@ -45,16 +46,15 @@ const SideBarTemplate: FC<Props> = ({ SideBar }) => {
         <SideBar />
       </Drawer>
 
-      {isDesktopNavOpen && (
-        <div
-          style={{
-            minWidth: "240px",
-            maxWidth: "240px",
-          }}
-        >
-          <SideBar />
-        </div>
-      )}
+      <div
+        style={{
+          minWidth: "240px",
+          maxWidth: "240px",
+          display: isDesktopNavOpen ? "block" : "none",
+        }}
+      >
+        <SideBar />
+      </div>
 
       <div
         style={{
