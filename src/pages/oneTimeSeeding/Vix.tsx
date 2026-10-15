@@ -4,13 +4,13 @@ import Breadcrumb from "../../components/breadCrumbs/BreadCrumb";
 import ExcelUpload from "../../components/excel/ExcelUpload";
 import DataTable from "../../components/dataTable/DataTable";
 import { ColumnDef } from "../../types/commonType";
-import { convertToIST } from "../../helperFunction/timeFormate";
 import Button from "../../components/input/Button";
 import { apis, getApi } from "../../const/apis";
 import axios from "axios";
 import { toast } from "react-toastify";
 import DropDown from "../../components/input/DropDown";
 import { csvToDB, fetchJsontoDB } from "../../const/vix/vix";
+import { convertToIST } from "../../helperFunction/dateRelated";
 
 type HeadingType = "csvToDB" | "fetchJsontoDB";
 

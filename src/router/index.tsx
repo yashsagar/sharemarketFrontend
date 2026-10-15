@@ -8,6 +8,7 @@ import { ChartsRoutes } from "./Charts.routes";
 import { DayToDayUpdateRoutes } from "./DayToDayUpdate.routes";
 import { ManualUpdateRoutes } from "./ManualUpdate.routes";
 import { OneTimeSeedingRoutes } from "./OneTimeSeeding.routes";
+import { ComexRoutes } from "./Comex.routes";
 
 const rootLevelRoutes = createRoutesFromElements(
   <Route path="/">
@@ -16,6 +17,7 @@ const rootLevelRoutes = createRoutesFromElements(
     {ManualUpdateRoutes}
     {DayToDayUpdateRoutes}
     {ChartsRoutes}
+    {ComexRoutes}
   </Route>,
 );
 

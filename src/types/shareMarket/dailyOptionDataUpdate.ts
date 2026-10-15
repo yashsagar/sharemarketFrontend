@@ -1,0 +1,41 @@
+export type OptionDataType = {
+  optionSymbol: "OPTSTK" | "OPTIDX";
+  symbol: string;
+  expiryDate: Date;
+  stringExpiryDate: string;
+  optionType: "CE" | "PE";
+  strikePrice: number;
+  previousDayClose: number;
+  open: number;
+  high: number;
+  low: number;
+  close: number;
+  settlementClose: number;
+  netchange: number;
+  OI: number;
+  tradedQty: number;
+  tradedContract: number;
+  underlingPrice: number;
+  notionalValue: number;
+  premiumTradedValue: number;
+  date: Date;
+  stringDate: string;
+  totalOptionValue: number;
+};
+
+export type OptionCSVHeaderFormat = {
+  contractName: string;
+  previousDayClose: number;
+  open: number;
+  high: number;
+  low: number;
+  close: number;
+  settlementClose: number;
+  netchange: number;
+  OI: number;
+  tradedQty: number;
+  tradedContract: number;
+  underlingPrice: number;
+  notionalValue: number;
+  premiumTradedValue: number;
+};

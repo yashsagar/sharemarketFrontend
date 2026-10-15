@@ -3,7 +3,6 @@ import { routes } from "../../const/routes";
 import Breadcrumb from "../../components/breadCrumbs/BreadCrumb";
 import DataTable from "../../components/dataTable/DataTable";
 import { ColumnDef } from "../../types/commonType";
-import { convertToIST } from "../../helperFunction/timeFormate";
 import Button from "../../components/input/Button";
 import { apis, getApi } from "../../const/apis";
 import axios from "axios";
@@ -11,6 +10,7 @@ import { toast } from "react-toastify";
 import CustomDatePicker from "../../components/input/CustomDatePicker";
 import dayjs, { Dayjs } from "dayjs";
 import { fetchJsontoDB } from "../../const/vix/vix";
+import { convertToIST } from "../../helperFunction/dateRelated";
 
 const ManualUpdateVix: FC = () => {
   const [excelData, setExcelData] = useState<Record<string, string>[]>([]);

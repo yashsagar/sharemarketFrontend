@@ -9,6 +9,7 @@ type MyButtonProps = ButtonProps & {
   data?: unknown;
   icon?: ReactNode;
   sx?: SxProps;
+  loadingCircleSize?: number;
   onClick: <Data = any>(
     event: React.MouseEvent<HTMLButtonElement>,
     data: Data,
@@ -33,6 +34,7 @@ const Button: FC<MyButtonProps> = ({
   size = "medium",
   variant = "contained",
   sx,
+  loadingCircleSize = 16,
   ...rest
 }) => {
   const handleClick = useCallback(
@@ -60,7 +62,7 @@ const Button: FC<MyButtonProps> = ({
       {isLoading ? (
         <>
           <CircularProgress
-            size={16}
+            size={loadingCircleSize}
             sx={{ marginRight: "8px", color: "inherit" }}
           />
           Loading...

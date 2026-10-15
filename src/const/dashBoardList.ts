@@ -3,4 +3,5 @@ export const dashBoardList = {
   "manualUpdate.manualUpdate": "Manual Update",
   "dayToDayUpdate.dayToDayUpdate": "Day To Day Update",
   "charts.charts": "Charts",
+  "comex.comex": "Comex",
 } as const;
